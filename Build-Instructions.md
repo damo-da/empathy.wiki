@@ -28,6 +28,8 @@ To make music in LEmpathy aka LoonLight (MoonLight + Linux!)
 ##Installing Dependencies
 
 ###Linux
+LEmpathy successfully builds up in Ubuntu 15.04 64-bit using the following procedure. I hope you approach a similar procedure for your Linux distro :)
+
 Make:
 
     sudo apt-get install build-essential
