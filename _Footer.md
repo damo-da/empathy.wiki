@@ -1,4 +1,4 @@
-(c) underscoredam 2015. 
+(c) underscoredam 2016. 
 
 Empathy and any of its flavors are distributed under the [MIT License](https://opensource.org/licenses/MIT).
 
