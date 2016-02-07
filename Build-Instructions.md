@@ -6,9 +6,12 @@ So choose the flavor you want to. And let's build Empathy in the flavor you like
 Empathy has been kept away from unnecessary dependencies as much as possible, however, some dependencies must be met.
  
 ###Common Dependencies
-**C++ Compiler**: To compile the C++ project.
+**A C++ Compiler**: To compile the C++ project.
+
 **make**: To make the project
+
 **cmake**: To intelligent `make` the project
+
 **pkg-config**: Finding packages in an OS can be very hard. That's where `pkg-config` plays by locating these packages[Used by `CMake`].
 
 **GLEW**:
@@ -24,3 +27,21 @@ To make music in LEmpathy aka LoonLight (MoonLight + Linux!)
 
 ##Installing Dependencies
 
+###Linux
+Make:
+
+    sudo apt-get install build-essential
+
+CMake:
+
+    sudo apt-get install software-properties-common
+    sudo add-apt-repository ppa:george-edison55/cmake-3.x
+    sudo apt-get update`
+
+`pkg-config`:
+
+    sudo apt-get install pkg-config
+
+`GLEW` and `GLFW`:
+
+    sudo apt-get install libglew-dev libglfw-dev libglfw3-dev
