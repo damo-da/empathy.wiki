@@ -45,3 +45,5 @@ CMake:
 `GLEW` and `GLFW`:
 
     sudo apt-get install libglew-dev libglfw-dev libglfw3-dev
+
+`irrKlang` is already placed in the LEmpathy/libs folder. Hurray! You have installed the dependencies!
