@@ -1,5 +1,5 @@
 
-There are going to be so many flavors of Empathy: LEmpathy(Linux + Empathy, made for linux but, works for any desktop), AEmpathy(Android + Empathy, not yet released), iEmpathy (iOS + Empathy, not yet released),
+There are going to be so many flavors of Empathy: DEmpathy(Desktop + Empathy, made for linux but, works for any desktop), AEmpathy(Android + Empathy, not yet released), iEmpathy (iOS + Empathy, not yet released),
 So choose the flavor you want to. And let's build Empathy in the flavor you like!
 
 ##Meeting Dependencies
@@ -17,18 +17,18 @@ Empathy has been kept away from unnecessary dependencies as much as possible, ho
 **GLEW**:
 To make Empathy platform-independent, some uniform libraries are required. Empathy at the very core is made in close relation with GLEW.
 
-###LEmpathy
+###DEmpathy
 
 **GLFW3**
 To show window, we need something. Let it be GLFW. 
  
 **irrKlang**
-To make music in LEmpathy aka LoonLight (MoonLight + Linux!) 
+To make music in DEmpathy aka DoonLight (MoonLight + Desktop!) 
 
 ##Installing Dependencies
 
 ###Linux
-LEmpathy successfully builds up in Ubuntu 15.04 64-bit using the following procedure. I hope you approach a similar procedure for your Linux distro :)
+DEmpathy successfully builds up in Ubuntu 15.04 64-bit using the following procedure. I hope you approach a similar procedure for your Linux distro :)
 
 Make:
 
@@ -49,4 +49,4 @@ CMake:
 
     sudo apt-get install libglew-dev libglfw-dev libglfw3-dev
 
-`irrKlang` is already placed in the LEmpathy/libs folder. Hurray! You have installed the dependencies!
+`irrKlang` is already placed in the DEmpathy/libs folder. Hurray! You have installed the dependencies!
