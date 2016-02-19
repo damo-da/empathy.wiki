@@ -63,3 +63,8 @@ Okay Windows folks, I haven't tested this but the procedure goes something like 
 -GLEW: Download GLEW from [here](https://sourceforge.net/projects/glew/files/glew/1.13.0/glew-1.13.0-win32.zip/download) and follow the instructions [here](http://glew.sourceforge.net/install.html)
 
 -GLFW: Download from [here](http://www.glfw.org/download.html)
+
+----------------
+So let's hope that your installation is successful. If not, and you won't give up without compiling it from scratch, drop by a short mail on the address given below!
+
+----------------------------------
