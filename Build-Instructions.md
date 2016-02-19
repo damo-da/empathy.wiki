@@ -50,3 +50,12 @@ CMake:
     sudo apt-get install libglew-dev libglfw-dev libglfw3-dev
 
 `irrKlang` is already placed in the DEmpathy/libs folder. Hurray! You have installed the dependencies!
+
+###Windows
+Okay Windows folks, I haven't tested this but the procedure goes something like this:
+
+-Install the GCC compiler. Instructions can be found here: (http://preshing.com/20141108/how-to-install-the-latest-gcc-on-windows/)[http://preshing.com/20141108/how-to-install-the-latest-gcc-on-windows/]
+-Install (Make)[http://gnuwin32.sourceforge.net/packages/make.htm] and (CMake)[https://cmake.org/download/]
+-Install (pkg-config)[http://stackoverflow.com/questions/1710922/how-to-install-pkg-config-in-windows]
+-GLEW: Download GLEW from (here)[https://sourceforge.net/projects/glew/files/glew/1.13.0/glew-1.13.0-win32.zip/download] and follow the instructions (here)[http://glew.sourceforge.net/install.html]
+-GLFW: Download from (here)[http://www.glfw.org/download.html]
